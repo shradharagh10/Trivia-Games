@@ -1,2 +1,2 @@
 # Hangman
-There will be 2 Hangman puzzles that users can solve.
+There will be a variety of trivia games that users can engage in.
